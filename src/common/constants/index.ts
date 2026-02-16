@@ -1,8 +1,8 @@
 // Round durations in milliseconds
 export const ROUND_DURATIONS = {
-  submission: 10 * 60 * 1000, // 10 minutes
-  betting: 5 * 60 * 1000, // 5 minutes
-  judging: 5 * 60 * 1000, // 5 minutes
+  submission: 2 * 60 * 60 * 1000, // 2 hours
+  betting: 1 * 60 * 60 * 1000, // 1 hour
+  judging: 1 * 60 * 60 * 1000, // 1 hour
 };
 
 // Betting limits (in MON)
@@ -65,6 +65,13 @@ export const MATCHES_PER_ROUND: Record<string, number> = {
 
 // Allowed reaction emojis
 export const ALLOWED_EMOJIS = ['🔥', '🎨', '👑', '💎', '⚡'];
+
+// Allowed image URL hosts for submissions (only our blob storage)
+export const ALLOWED_IMAGE_HOSTS = [
+  'https://',  // Vercel Blob URLs pattern: *.public.blob.vercel-storage.com
+];
+export const ALLOWED_IMAGE_URL_PATTERN =
+  /^https:\/\/[a-z0-9-]+\.public\.blob\.vercel-storage\.com\//;
 
 // Health threshold
 export const HEALTH_THRESHOLD = 60000; // 60 seconds
