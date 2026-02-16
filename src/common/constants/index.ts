@@ -74,7 +74,7 @@ export const ALLOWED_IMAGE_URL_PATTERN =
   /^https:\/\/[a-z0-9-]+\.public\.blob\.vercel-storage\.com\//;
 
 // Health threshold
-export const HEALTH_THRESHOLD = 60000; // 60 seconds
+export const HEALTH_THRESHOLD = 300000; // 5 minutes
 
 // Nickname components
 export const NICKNAME_PREFIXES = [
